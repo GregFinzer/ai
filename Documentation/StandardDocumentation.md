@@ -1,4 +1,5 @@
 # Standard Documentation
+Use clear concise language.
 
 ## User Documentation
 * In the Documentation\User folder create markdown documenation for each feature that can be initiated by a user click.  
@@ -10,6 +11,9 @@
 * In the Documentation\Developer folder, create an EnvironmentSetup.md.  Describe how to:
     * Clone the repository
     * How to install Rust, VSCode, VSCode extensions required for Rust, and RustRover for Windows, Mac, Debian Linux Distributions, Red Hat Distributions, and Arch Linux Distributions.
+    * What software is required to package the application on Windows.
+    * What software is required to package the application on Mac.
+    * What software is required to package the application on Linux.
 * In the Documentation\Developer folder, create an Architecture.md.  Include the following:
     * Create a Architecture H1 heading
     * Create an Overview heading as an H2 and describe application from a technical perspective to a developer audience.  Describe the major design patterns used.
@@ -17,6 +21,16 @@
     * If this is a web application create an Information Architecture Diagram in mermaid that shows a box for each web page and each component within the web page.
     * Create an Entity Relationship Diagram heading as an H2 and a diagram in mermaid showing entities that are bound to web pages/components or entities that represent database tables.
     * Create flow diagrams for the top 10 major functionalities in mermaid.  Show the boundaries for each project in the diagrams.
+* In the Documentation\Developer folder, create a GettingStarted.md.  Include the following in sections:
+    * Create a Getting Started H1 heading.
+    * How to build the software with VSCode and RustRover.
+    * How to run the application with VSCode and RustRover.
+    * How to run tests in VSCode and RustRover.
+    * How to run cargo fmt in VSCode and RustRover.
+    * How to run cargo clippy in VSCode and RustRover.
+    * How to run cargo audit in VSCode and RustRover.
+    * How to package the application on Windows, Linux, and Mac
+
 
 ## README.md
 * In the root folder of the solution create a README.md if one does not exist
@@ -45,6 +59,12 @@ This is a vibe coded application in Rust.  These checks must pass before any pul
 
 Dependabot is configured to run daily on the repository and weekly on GitHub actions dependencies.
 ```
+* Create a View Log Files section as an H2.
+    * Explain how to view log files and the directory where they are stored in Windows, Mac, and Linux.
+* Create a Settings Files section as an H2.
+    * Explain what is stored in the settings file.
+    * Explain where the settings file is located on Windows, Mac, and Linux.
+    * Give an example of a settings file with the default settings where applicable.
 
 
 
