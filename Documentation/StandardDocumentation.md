@@ -51,12 +51,18 @@
     * How to run cargo clippy in VSCode and RustRover.
     * How to run cargo audit in VSCode and RustRover.
     * How to package the application on Windows, Linux, and Mac
+* In the docs\Developer folder, create a GitHub-Actions-Workflows.md file.
+    * Create a H1 heading of GitHub Actions Workflows
+    * Create an H2 heading of Overview
+        * Give an overview of the workflows and create a mermaid diagram of the relationships or dependencies.
+    * Create a H2 section for each Workflow that describes the purpose, when it is run, what commands it executes, any artifacts that it uses, and any artifacts that it creates.  
+
 
 ## Index.md
 * In the Documentation folder, create an Index.md 
 * At the top create an H1 with the name of the application plus the word Documentation
 * Create an H2 named Developer Documentation
-    * In the Development section add a bulleted list of links to Architecture.md, Environment-Setup.md, Getting-Started.md, and License in that order.
+    * In the Development section add a bulleted list of links to Architecture.md, Environment-Setup.md, Getting-Started.md, GitHub-Actions-Workflows.md, and License in that order.
 * Create an H2 named User Documentation
     * Create links to the documentation for each feature.  Use headings, sections, and bullet points to group features semantically.
 
@@ -99,7 +105,7 @@ Dependabot is configured to run daily on the repository and weekly on GitHub act
     * Explain where the settings file is located on Windows, Mac, and Linux.
     * Give an example of a settings file with the default settings where applicable.
 * Add a Development section as an H2
-    * In the Development section add a bulleted list of links to Architecture.md, Environment-Setup.md, Getting-Started.md, Build-Test-And-Package.md, and License in that order.
+    * In the Development section add a bulleted list of links to Architecture.md, Environment-Setup.md, Getting-Started.md, GitHub-Actions-Workflows.md, and License in that order.
     * The last bullet point should have a link in bold named Full Documentation that links to GitHub pages for this application.
 
 
